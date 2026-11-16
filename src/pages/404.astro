@@ -1,0 +1,16 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { V2, WA_HREF } from "../data/v2";
+---
+
+<Layout title="Halaman tidak ditemukan | Mahabbati" description="Halaman yang kamu cari tidak ada." current="home">
+  <header class="page-head container">
+    <h1>Halaman ini tidak ditemukan</h1>
+    <p class="sec-lead">Mungkin tautannya sudah berubah. Lanjutkan dari salah satu halaman berikut.</p>
+    <div class="hero__actions">
+      <a class="btn" href={V2("/")}>Ke beranda</a>
+      <a class="btn btn--quiet" href={V2("/layanan/")}>Layanan & Paket</a>
+      <a class="btn btn--quiet" href={WA_HREF} rel="noopener">Tanya tim WO</a>
+    </div>
+  </header>
+</Layout>
