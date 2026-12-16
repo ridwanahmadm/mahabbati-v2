@@ -1,6 +1,6 @@
 # Mahabbati Design System
 
-> Dokumentasi design system aplikasi Mahabbati (ta'aruf syar'i dan wedding organizer). Warna ungu merek #45445E, #69699E, #C9CFF2. Headline Libre Baskerville, teks Helvetica Neue. Sumber: file Figma KzR9FD2AfuhXQ0FszaMwiN. Versi 1.1.0, 2026-12-16.
+> Dokumentasi design system aplikasi Mahabbati (ta'aruf syar'i dan wedding organizer). Warna ungu merek #45445E, #69699E, #C9CFF2. Headline Libre Baskerville, teks Helvetica Neue. Sumber: file Figma KzR9FD2AfuhXQ0FszaMwiN. Versi 1.2.0, 2026-12-17.
 
 Sebelum mengubah apa pun, baca `AGENTS.md` lalu `CHANGELOG.md`. Untuk mempelajari sistem, baca `mahabbati-ds.md` (satu file berisi semua bagian). Gunakan file JSON dan TS bila butuh nilai di kode.
 
