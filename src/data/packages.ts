@@ -14,11 +14,11 @@ import { NEEDS_EN, ITEM_TEXT_EN, PACKAGES_EN, RUNDOWN_EN, WO_STEPS_EN, GUEST_RAN
 export type NeedId = "lengkap" | "akad" | "masjid" | "walimah" | "khitbah" | "tempat";
 
 export const NEEDS: { id: NeedId; label: string; short: string; photo: string; alt: string }[] = [
-  { id: "lengkap", label: "Paket lengkap", short: "Dari akad sampai walimah, diurus satu tim.", photo: "n-stage", alt: "Pelaminan berhias bunga merah dan putih dengan kursi pengantin berukir emas." },
-  { id: "akad", label: "Akad nikah", short: "Ijab qabul yang khidmat, di rumah atau di gedung.", photo: "n-ijab", alt: "Jabat tangan pengantin pria dan wali di atas meja akad saat ijab qabul." },
+  { id: "lengkap", label: "Paket lengkap", short: "Dari akad sampai walimah, diurus satu tim.", photo: "v2-mahabbati-complete", alt: "Dekorasi walimah dengan lampu kristal, rangkaian bunga, dan kue pengantin." },
+  { id: "akad", label: "Akad nikah", short: "Ijab qabul yang khidmat, di rumah atau di gedung.", photo: "v2-paket-akad", alt: "Sofa pengantin putih dengan selendang brokat emas di depan dinding bunga." },
   { id: "masjid", label: "Akad di masjid", short: "Akad di masjid mitra, adab masjidnya tetap terjaga.", photo: "v-masjid-court", alt: "Pelataran masjid putih dengan ukiran kerawang." },
-  { id: "walimah", label: "Walimah", short: "Jamuan, pelaminan, dan dokumentasi untuk resepsi.", photo: "wo-decor-lavender", alt: "Pelaminan berhias bunga lavender dan tirai." },
-  { id: "khitbah", label: "Khitbah & lamaran", short: "Pertemuan dua keluarga yang hangat dan tertata.", photo: "n-ring-lamaran", alt: "Cincin dipasangkan ke jari calon pengantin wanita yang berhias inai." },
+  { id: "walimah", label: "Walimah", short: "Jamuan, pelaminan, dan dokumentasi untuk resepsi.", photo: "v2-paket-walimah", alt: "Pelaminan walimah dengan sofa putih dan rangkaian bunga di depan dinding ungu." },
+  { id: "khitbah", label: "Khitbah & lamaran", short: "Pertemuan dua keluarga yang hangat dan tertata.", photo: "v2-paket-khitbah", alt: "Kursi kayu berhias kain putih di depan dinding tanaman hijau." },
   { id: "tempat", label: "Tempat saja", short: "Sewa tempat mitra: masjid, gedung, taman, atau villa.", photo: "v-ballroom", alt: "Ballroom dengan lampu gantung dan meja tamu bertaplak putih." },
 ];
 
@@ -155,8 +155,8 @@ export const PACKAGES: Package[] = [
     promise: "Akad dan walimah dalam satu paket, diurus satu tim.",
     forWho: "Untuk kalian yang ingin menyerahkan semuanya, dari 100 sampai 500 tamu.",
     summary: "Catering, dekorasi, rias dan busana, foto dan video, ustadz, MC, dan crew. Pilih tingkatnya sesuai jumlah tamu.",
-    photo: "n-stage",
-    gallery: ["n-stage", "wo-decor-lavender", "wo-catering", "n-siger", "wo-catering-2", "n-bride-arch"],
+    photo: "v2-mahabbati-complete",
+    gallery: ["v2-mahabbati-complete", "wo-decor-lavender", "wo-catering", "n-siger", "wo-catering-2", "n-bride-arch"],
     variants: [complete(100, 40_000_000, 4), complete(200, 50_000_000, 4), complete(300, 75_000_000, 6), complete(500, 96_000_000, 6)],
   },
   {
@@ -169,8 +169,8 @@ export const PACKAGES: Package[] = [
     promise: "Ijab qabul yang khidmat, tanpa repot di belakang layar.",
     forWho: "Untuk akad di rumah atau gedung. Walimah bisa menyusul, atau diadakan terpisah.",
     summary: "Setiap tingkat sudah termasuk 4 sesi kelas pranikah via Zoom, ustadz, MC, foto dan video, serta crew. Tingkat di atasnya menambah rias dan catering.",
-    photo: "n-ijab",
-    gallery: ["n-ijab", "n-doa", "wo-ring", "hands"],
+    photo: "v2-paket-akad",
+    gallery: ["v2-paket-akad", "n-doa", "wo-ring", "hands"],
     variants: [
       tier("coordination", "Coordination", 17_000_000, akadBase),
       tier("intimate", "Intimate", 25_000_000, [...akadBase, ["muaAttire"]]),
@@ -207,8 +207,8 @@ export const PACKAGES: Package[] = [
     promise: "Resepsi yang tertata, tamu pulang dengan kesan baik.",
     forWho: "Akad sudah terlaksana, kini saatnya resepsi untuk 100 sampai 300 tamu.",
     summary: "Catering, dekorasi, rias dan busana, foto dan video, ustadz, MC, crew, buku tamu, dan voucher hotel untuk pengantin.",
-    photo: "wo-decor-lavender",
-    gallery: ["wo-decor-lavender", "wo-catering", "wo-catering-2", "v-ballroom"],
+    photo: "v2-paket-walimah",
+    gallery: ["v2-paket-walimah", "wo-catering", "wo-catering-2", "v-ballroom"],
     variants: [
       tier("intimate", "Intimate", 43_000_000, [["catering", 100], ["dekorasi"], ["muaAttire"], ["photovideo", 3], ...team, crew(4), ...walimahExtras]),
       tier("signature", "Signature", 52_000_000, [["catering", 200], ["dekorasi"], ["muaAttire"], ["photovideo", 3], ...team, crew(4), ...walimahExtras]),
@@ -224,8 +224,8 @@ export const PACKAGES: Package[] = [
     promise: "Pertemuan dua keluarga yang hangat dan tertata.",
     forWho: "Untuk lamaran di rumah keluarga, dengan atau tanpa jamuan.",
     summary: "Dekorasi, rias, ustadz, MC, foto dan video, serta crew. Tingkat Intimate dan Signature menambah catering untuk tamu.",
-    photo: "n-ring-lamaran",
-    gallery: ["n-ring-lamaran", "j-khitbah", "wo-ring", "v-dining"],
+    photo: "v2-paket-khitbah",
+    gallery: ["v2-paket-khitbah", "j-khitbah", "wo-ring", "v-dining"],
     variants: [
       tier("coordination", "Coordination", 15_000_000, [["dekorasi"], ["mua"], ["photovideo", 2], ...team, crew(4)]),
       tier("intimate", "Intimate", 20_000_000, [["catering", 50], ["dekorasi"], ["mua"], ["photovideo", 2], ...team, crew(4)]),

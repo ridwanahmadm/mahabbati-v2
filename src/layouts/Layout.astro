@@ -13,8 +13,10 @@ interface Props {
   current?: "home" | "layanan" | "aplikasi" | "tentang";
   /** Home only: the header sits transparent over the hero photograph until the page scrolls. */
   overHero?: boolean;
+  /** Focused pages (Masuk): logo and a way home only, no menu, no footer. */
+  minimal?: boolean;
 }
-const { title, description, current = "home", overHero = false } = Astro.props;
+const { title, description, current = "home", overHero = false, minimal = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -32,11 +34,11 @@ const { title, description, current = "home", overHero = false } = Astro.props;
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten</a>
-    <Header current={current} over={overHero} />
+    <Header current={current} over={overHero} minimal={minimal} />
     <main id="konten" tabindex="-1">
       <slot />
     </main>
-    <Footer />
+    {!minimal && <Footer />}
     <script>
       import "../scripts/v2.ts";
     </script>

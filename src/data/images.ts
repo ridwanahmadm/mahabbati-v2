@@ -1,13 +1,13 @@
 import type { ImageMetadata } from "astro";
 
-const photoFiles = import.meta.glob<{ default: ImageMetadata }>("/src/assets/photos/*.jpg", { eager: true });
+const photoFiles = import.meta.glob<{ default: ImageMetadata }>("/src/assets/photos/*.{jpg,webp}", { eager: true });
 const screenFiles = import.meta.glob<{ default: ImageMetadata }>("/src/assets/screens/**/*.{png,jpg}", {
   eager: true,
 });
 
 const byName = (files: Record<string, { default: ImageMetadata }>, base: string) =>
   Object.fromEntries(
-    Object.entries(files).map(([path, mod]) => [path.replace(base, "").replace(/\.(jpg|png)$/, ""), mod.default]),
+    Object.entries(files).map(([path, mod]) => [path.replace(base, "").replace(/\.(jpg|png|webp)$/, ""), mod.default]),
   );
 
 export const PHOTOS = byName(photoFiles, "/src/assets/photos/");

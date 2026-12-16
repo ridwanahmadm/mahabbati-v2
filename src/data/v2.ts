@@ -57,13 +57,13 @@ export const STANDARDS = [
   { title: "Penawaran tertulis sebelum DP", body: "Semua item dan harga tertulis dalam satu dokumen, jadi kalian tahu persis apa yang dibayar." },
 ];
 
-// ILUSTRASI: foto Unsplash, bukan dokumentasi acara Mahabbati. Ganti dengan foto acara asli bila sudah ada.
+// Foto acara Mahabbati, sama dengan aset di mahabbati.com (production).
 export const PORTFOLIO = [
-  { photo: "v2-akad-ijab", caption: "Ilustrasi: ijab qabul di rumah keluarga", alt: "Pengantin pria berjabat tangan dengan wali saat ijab qabul, disaksikan penghulu dan keluarga." },
-  { photo: "v2-joglo", caption: "Ilustrasi: akad di pendopo joglo", alt: "Tamu duduk di taman menghadap pendopo joglo yang dihias tirai putih." },
-  { photo: "n-venue-arch", caption: "Ilustrasi: walimah di gedung", alt: "Gerbang bunga mawar di ruang resepsi, pelaminan di ujung ruangan." },
-  { photo: "n-pelaminan", caption: "Ilustrasi: pelaminan walimah", alt: "Pelaminan dengan sofa krem di depan dinding bunga warna-warni." },
-  { photo: "wo-catering", caption: "Ilustrasi: prasmanan walimah", alt: "Aneka hidangan prasmanan di meja saji berhias bunga putih." },
+  { photo: "v2-suasana-1", caption: "Ijab qabul", alt: "Jabat tangan pengantin pria dan wali saat ijab qabul." },
+  { photo: "v2-suasana-2", caption: "Buku nikah", alt: "Buku nikah hijau di tangan pengantin berbusana kebaya putih." },
+  { photo: "v2-suasana-3", caption: "Haru setelah akad", alt: "Pengantin pria berpelukan dengan tamu pria di depan pelaminan berhias bunga." },
+  { photo: "v2-suasana-4", caption: "Meja akad", alt: "Meja akad dengan kursi krem dan rangkaian bunga putih, dilihat dari atas." },
+  { photo: "v2-suasana-5", caption: "Keluarga menyimak akad", alt: "Tamu wanita berkerudung putih, tampak dari belakang, menyimak akad lewat layar." },
 ];
 
 export const FAQ = [
@@ -90,4 +90,4 @@ export const FAQ = [
 ];
 
 /** Photo sources for the credits on /v2/tentang/. */
-export const V2_PHOTOS = ["v2-walimah-tent", "v2-akad-ijab", "v2-joglo", "n-venue-arch", "n-pelaminan", "wo-catering", "n-stage", "n-ijab", "v-masjid-court", "wo-decor-lavender", "n-ring-lamaran"];
+export const V2_PHOTOS = ["v2-hero", "v2-suasana-1", "v2-suasana-2", "v2-suasana-3", "v2-suasana-4", "v2-suasana-5", "v2-mahabbati-complete", "v2-paket-akad", "v-masjid-court", "v2-paket-walimah", "v2-paket-khitbah"];

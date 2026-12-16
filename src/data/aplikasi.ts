@@ -5,7 +5,7 @@ export const APLIKASI_COPY = {
     desc: "Ta'aruf lewat aplikasi Mahabbati: profil terverifikasi, kuota kembali bila tak dibalas 7 hari, foto muslimah hanya ditinjau admin wanita, nadzhor didampingi wali.",
     h1: "Ta'aruf seharusnya menenangkan.",
     lead: "Profil yang jelas, pengajuan yang tidak digantung, dan pendampingan sampai akad. Semuanya di aplikasi Mahabbati.",
-    heroNote: "Daftar gratis, dan pengajuan ta'aruf pertamamu tanpa biaya.",
+    heroNote: "Daftar gratis, pengajuan ta'aruf pertama juga gratis.",
     phoneKandidat: "Layar detail kandidat dengan skor kompatibilitas 89% dari AI Matchmaker.",
     phoneHome: "Beranda aplikasi Mahabbati: rekomendasi calon, menu Wedding Organizer, kajian, dan ujian pranikah.",
     painsTitle: "Tiga hal yang membuat ta'aruf melelahkan, dan jawaban kami.",

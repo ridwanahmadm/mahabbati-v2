@@ -1,9 +1,8 @@
 ---
 import V2Layout from "../layouts/Layout.astro";
 import CtaBand from "../components/CtaBand.astro";
-import { CREDITS } from "../data/images";
 import { WA, EMAIL, ADDRESS, INSTAGRAM_URL, url, KELAS_URL } from "../data/site";
-import { V2, WA_HREF, V2_PHOTOS } from "../data/v2";
+import { V2, WA_HREF } from "../data/v2";
 
 const PARTS = [
   {
@@ -25,7 +24,6 @@ const PARTS = [
     cta: "Kenali aplikasinya",
   },
 ];
-const credits = V2_PHOTOS.filter((p) => CREDITS[p]).map((p) => ({ name: p, href: CREDITS[p] }));
 ---
 
 <V2Layout
@@ -87,17 +85,6 @@ const credits = V2_PHOTOS.filter((p) => CREDITS[p]).map((p) => ({ name: p, href:
     </div>
   </section>
 
-  <section class="sec--s" id="kredit-foto" aria-labelledby="kredit-title">
-    <div class="container">
-      <h2 id="kredit-title">Kredit foto</h2>
-      <p class="sec-lead">
-        Foto di halaman ini adalah ilustrasi dari Unsplash, bukan dokumentasi acara Mahabbati.
-      </p>
-      <ul class="credits">
-        {credits.map((c) => <li><a href={c.href} rel="noopener">{c.href.replace("https://", "")}</a></li>)}
-      </ul>
-    </div>
-  </section>
 
   <CtaBand />
 </V2Layout>

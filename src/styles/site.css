@@ -557,3 +557,72 @@ main:focus { outline: none; }
 @media (min-width: 60.0625rem) {
   .moments > :first-child { position: sticky; top: calc(var(--header-h) + var(--space-xl)); }
 }
+
+/* Masuk (/masuk/): split page, photograph and verse on the left from 1024px, form on the right. */
+.login { display: grid; grid-template-columns: minmax(0, 1fr); min-height: calc(100svh - var(--header-h)); border-top: 1px solid var(--color-rule); }
+@media (min-width: 64rem) { .login { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.login__art { display: none; position: sticky; top: var(--header-h); align-self: start; height: calc(100svh - var(--header-h)); overflow: hidden; background: var(--color-night); }
+@media (min-width: 64rem) { .login__art { display: block; } }
+.login__art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.login__art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, color-mix(in oklab, var(--color-scrim) 78%, transparent), transparent 55%); }
+.login__verse { position: absolute; z-index: var(--z-base); left: var(--space-xl); right: var(--space-xl); bottom: var(--space-xl); margin: 0; max-width: 32rem; color: var(--color-night-ink); }
+.login__verse::before { content: ""; display: block; width: 48px; height: var(--rule-hair); background: var(--color-gold-soft); margin-bottom: var(--space-md); }
+.login__verse blockquote { margin: 0; font-family: var(--font-display); font-size: var(--text-xl); line-height: 1.45; }
+.login__verse figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-night-muted); }
+
+.login__side { display: flex; flex-direction: column; }
+.login__panel { flex: 1; width: 100%; max-width: 28rem; margin-inline: auto; padding: var(--space-xl) var(--space-lg); align-self: center; display: flex; flex-direction: column; justify-content: center; }
+.login__panel h1 { font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(1.75rem, 4vw + 1rem, var(--text-3xl)); line-height: 1.1; letter-spacing: var(--tracking-display); overflow-wrap: break-word; min-width: 0; text-wrap: balance; margin: 0; }
+.login__lead { max-width: none; margin: var(--space-sm) 0 var(--space-xl); color: var(--color-muted); font-size: var(--text-md); }
+
+.field { margin-bottom: var(--space-md); }
+.field label { display: block; margin-bottom: var(--space-xs); font-size: var(--text-sm); font-weight: 560; color: var(--color-ink); }
+.field input { width: 100%; min-height: 52px; padding: 0 var(--space-md); border: 1px solid var(--color-rule); border-radius: var(--radius-control); background: var(--color-paper); color: var(--color-ink); font: inherit; font-size: var(--text-md); transition: border-color var(--dur-short) var(--ease-out); }
+.field input::placeholder { color: var(--color-muted); }
+.field input:hover { border-color: var(--color-muted); }
+.field input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; border-color: var(--color-focus); }
+.field input:disabled { background: var(--color-paper-2); color: var(--color-muted); cursor: not-allowed; }
+.field input[aria-invalid="true"] { border-color: var(--color-error); }
+.field__wrap { position: relative; }
+.field__wrap input { padding-right: 52px; }
+.field__toggle { position: absolute; right: 4px; top: 4px; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: var(--radius-xs); background: transparent; color: var(--color-muted); cursor: pointer; transition: color var(--dur-short) var(--ease-out); }
+.field__toggle:hover { color: var(--color-ink); }
+
+.login__row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm) var(--space-md); margin: var(--space-xs) 0 var(--space-lg); font-size: var(--text-sm); }
+.check { display: inline-flex; align-items: center; gap: var(--space-xs); color: var(--color-ink-2); cursor: pointer; }
+.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--color-accent); }
+.login__submit, .login__google { width: 100%; }
+.login__status { margin: var(--space-md) 0 0; padding: var(--space-sm) var(--space-md); border-radius: var(--radius-xs); background: var(--color-paper-2); font-size: var(--text-sm); color: var(--color-ink-2); }
+.login__or { display: flex; align-items: center; gap: var(--space-md); margin: var(--space-lg) 0; font-size: var(--text-sm); color: var(--color-muted); }
+.login__or::before, .login__or::after { content: ""; flex: 1; height: var(--rule-hair); background: var(--color-rule); }
+.login__signup { margin: var(--space-lg) 0 0; text-align: center; font-size: var(--text-md); color: var(--color-ink-2); }
+
+.app-card { display: none; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-md); align-items: center; margin-top: var(--space-xl); padding: var(--space-md); border-radius: var(--radius-media); background: var(--color-paper-2); }
+@media (min-width: 64rem) { .app-card { display: grid; } }
+.app-card__qr { width: 104px; height: 104px; padding: 6px; border-radius: var(--radius-xs); background: var(--color-paper); border: 1px solid var(--color-rule); }
+.app-card__qr svg { display: block; width: 100%; height: 100%; }
+.app-card h2 { margin: 0; font-family: var(--font-body); font-size: var(--text-md); font-weight: 600; line-height: 1.35; }
+.app-card p { margin: var(--space-2xs) 0 0; font-size: var(--text-sm); color: var(--color-ink-2); }
+.app-card .app-card__note { color: var(--color-muted); }
+
+.app-nudge { display: none; align-items: center; gap: var(--space-sm); padding: var(--space-sm) var(--space-md); background: var(--color-night); color: var(--color-night-ink); }
+@media (max-width: 63.99rem) {
+  :root:not([data-os="ios"]) .app-nudge--android, :root[data-os="ios"] .app-nudge--ios { display: flex; }
+}
+:root[data-nudge="closed"] .app-nudge { display: none; }
+.app-nudge__mark { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: var(--radius-control); background: var(--color-paper); color: var(--color-accent); }
+.app-nudge__mark svg { width: 30px; height: auto; }
+.app-nudge__text { flex: 1; min-width: 0; margin: 0; font-size: var(--text-sm); line-height: 1.4; color: var(--color-night-muted); }
+.app-nudge__text strong { display: block; color: var(--color-night-ink); font-weight: 600; }
+.app-nudge .btn--sm { min-height: 40px; }
+.app-nudge__close { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: var(--radius-xs); background: transparent; color: var(--color-night-ink); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.app-nudge__close:hover { background: color-mix(in oklab, var(--color-night-ink) 12%, transparent); }
+
+/* Header: Masuk, the quiet twin of Konsultasi */
+@media (max-width: 64rem) { .v2-header__login { display: none; } }
+.v2-mobile .btn--quiet { margin-top: var(--space-sm); width: 100%; }
+.app-hero__alt { margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); }
+.cta__alt { margin-top: var(--space-md); color: var(--color-night-muted); font-size: var(--text-sm); }
+.cta__alt a { color: var(--color-night-ink); }
+.v2-header__home { display: inline-flex; align-items: center; gap: var(--space-2xs); min-height: 44px; font-size: var(--text-sm); text-decoration: none; }
+.v2-header__home:hover { text-decoration: underline; }

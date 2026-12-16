@@ -42,9 +42,10 @@ const qr = await QRCode.toString(PLAY_STORE_URL, { type: "svg", margin: 0, error
         <a class="btn" href={PLAY_STORE_URL} rel="noopener" data-track="play:v2-taaruf-hero">
           <Icon name="google-play" size={18} />Unduh di Google Play
         </a>
-        <a class="btn btn--quiet" href="#panduan">Lihat panduan ta’aruf</a>
+        <a class="btn btn--quiet" href={V2("/masuk/")} data-track="web:v2-taaruf-hero">Buka di browser</a>
       </div>
       <p class="app-hero__note">{c.heroNote}</p>
+      <p class="app-hero__alt">Pakai iPhone? Buka lewat browser dulu, versi iOS sedang disiapkan.</p>
     </div>
     <div class="app-hero__phones">
       <AppScreen src="kandidat" alt={c.phoneKandidat} width={260} class="app-hero__phone app-hero__phone--back" loading="eager" />
@@ -374,6 +375,7 @@ const qr = await QRCode.toString(PLAY_STORE_URL, { type: "svg", margin: 0, error
             <Icon name="google-play" size={18} />Unduh di Google Play
           </a>
         </div>
+        <p class="cta__alt">Pakai iPhone atau laptop? <a class="text-link" href={V2("/masuk/")}>Masuk lewat browser</a></p>
       </div>
       <div class="dl-qr">
         <div class="dl-qr__code" set:html={qr} role="img" aria-label="Kode QR menuju Mahabbati di Google Play" />

@@ -3,6 +3,13 @@
 export const PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.kasministudio.mahabbatimobile";
 
+/** The ta'aruf web app (same account as the Android app; the only route for iPhone until iOS ships). */
+export const APP_URL = "https://app.mahabbati.com";
+export const APP_LOGIN_URL = `${APP_URL}/login`;
+export const APP_REGISTER_URL = `${APP_URL}/register`;
+export const APP_FORGOT_URL = `${APP_URL}/forgot-password`;
+export const APP_GOOGLE_URL = `${APP_URL}/auth/google/redirect?mode=login`;
+
 // GANTI: App Store masih dalam review. Ganti href ini dengan link App Store resmi
 // setelah rilis (format: https://apps.apple.com/id/app/mahabbati/id<angka>).
 export const APP_STORE_URL = "https://apps.apple.com/id/app/mahabbati/id0000000000";

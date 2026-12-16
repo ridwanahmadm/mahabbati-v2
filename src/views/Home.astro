@@ -19,8 +19,8 @@ import { V2, WA_HREF, STANDARDS, PORTFOLIO, FAQ } from "../data/v2";
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero__media">
       <Image
-        src={photo("v2-walimah-tent")}
-        alt="Tenda walimah di taman dengan tirai bermotif geometris, lampu gantung, dan meja tamu berlapis kain plum."
+        src={photo("v2-hero")}
+        alt="Tangan pengantin dengan cincin menggenggam buket bunga baby’s breath putih."
         widths={[640, 960, 1280, 1600, 2000]}
         sizes="100vw"
         loading="eager"
@@ -81,9 +81,6 @@ import { V2, WA_HREF, STANDARDS, PORTFOLIO, FAQ } from "../data/v2";
       <div class="pf-head">
         <div>
           <h2 id="pf-title">Suasana yang bisa kalian bayangkan</h2>
-          <p class="pf-note">
-            Foto ilustrasi dari Unsplash, bukan dokumentasi acara Mahabbati. Dokumentasi acara kami bisa kalian lihat saat konsultasi.
-          </p>
         </div>
         <div class="pf-nav">
           <button type="button" class="round-btn" data-rail-prev aria-controls="pf-rail">
@@ -101,7 +98,6 @@ import { V2, WA_HREF, STANDARDS, PORTFOLIO, FAQ } from "../data/v2";
               <li>
                 <figure>
                   <Image src={photo(f.photo)} alt={f.alt} widths={[480, 720, 960]} sizes="(max-width: 40rem) 80vw, 560px" />
-                  <figcaption>{f.caption}</figcaption>
                 </figure>
               </li>
             ))
